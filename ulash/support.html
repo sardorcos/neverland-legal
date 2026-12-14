@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ulash · Support</title>
-<meta name="description" content="Help for Ulash: connecting devices, where received files are, sending via a browser link, and contact.">
+<meta name="description" content="Help for Ulash 1.0 with Wi-Fi pairing, sending files, saving received files, and diagnostics.">
 <meta name="theme-color" content="#0A3428">
 <style>
   :root {
@@ -65,37 +65,58 @@
 <section class="lang" id="en">
   <span class="lang-label">English</span>
   <h1>Ulash Support</h1>
-  <p class="lead">Send photos, videos and files between your own devices over Wi-Fi.</p>
-  <details><summary>The other device does not appear</summary><div class="answer"><p>Both devices must be on the same Wi-Fi network with Ulash open. Guest networks and some office Wi-Fi isolate devices from each other — use a home network or a phone hotspot. On iPhone, allow “Local Network” for Ulash in Settings → Privacy & Security → Local Network.</p></div></details>
-  <details><summary>How do I connect a device?</summary><div class="answer"><p>On the receiving device open Devices → Show QR. On the other device tap Scan QR, or pick it under “Nearby”. Check that both screens show the same 6-digit code and confirm.</p></div></details>
-  <details><summary>Where are received files?</summary><div class="answer"><p>iPhone/iPad: in the Files app → On My iPhone → Ulash, and in the app’s History. Use “Save to Photos” for photos and videos. Android: in History; use Share or Save to Photos.</p></div></details>
-  <details><summary>Does it work in the background?</summary><div class="answer"><p>Keep Ulash open on both devices during a transfer. A short switch to another app is fine; after a longer break the transfer continues automatically when you return.</p></div></details>
-  <details><summary>Can I send to a computer without the app?</summary><div class="answer"><p>Yes: Send → “Send via link” shows a QR code for a browser on the same Wi-Fi. The link works for 10 minutes and is not encrypted, so use it only on trusted networks.</p></div></details>
-  <details><summary>How do I remove a device or start over?</summary><div class="answer"><p>Devices → remove a device. Settings → Advanced → Reset device keys disconnects all devices; received files stay.</p></div></details>
+  <p class="lead">Help for Ulash 1.0. Send photos, videos and files between your own devices over Wi-Fi.</p>
+  <details><summary>The other device does not appear</summary><div class="answer"><p>Open Ulash on both devices and connect them to the same Wi-Fi network. Guest networks and some office networks isolate devices. Try a home network or hotspot that lets devices connect to each other. On iPhone and iPad, check that Ulash has access under Settings → Privacy &amp; Security → Local Network.</p></div></details>
+  <details><summary>How do I connect a device?</summary><div class="answer"><ol>
+    <li>On the receiving device, open <strong>Receive → Show invitation</strong>.</li>
+    <li>On the sending device, open <strong>Devices → Scan QR</strong> and scan the invitation. You can also tap <strong>Copy invitation</strong> on the receiving device and paste that text under <strong>Devices → Enter invitation</strong> on the sending device.</li>
+    <li>Compare the code in the request on the receiving device with the code shown on the sending device. It has eight hexadecimal characters, like <strong>XXXX-XXXX</strong>. Tap <strong>Connect</strong> on the receiving device if the codes match.</li>
+  </ol></div></details>
+  <details><summary>How do I send a file?</summary><div class="answer"><p>Open <strong>Send</strong>, pick a file, choose a connected device, and tap <strong>Send files</strong>. Tap <strong>Accept files</strong> on the receiving device.</p></div></details>
+  <details><summary>Where are my received files?</summary><div class="answer"><p>Find completed transfers under <strong>History</strong>. Tap <strong>Open file</strong>, use <strong>Share</strong> on iPhone, iPad or Android, or choose <strong>Save a copy…</strong> to save a separate copy. On iPhone and iPad, the copy can be saved through the system Files picker.</p></div></details>
+  <details><summary>Does it work in the background?</summary><div class="answer"><p>Keep Ulash open on both devices during a transfer. If the transfer pauses, reopen Ulash on both devices. Tap <strong>Resume</strong> on the sending device if needed.</p></div></details>
+  <details><summary>How do I send a file to a computer?</summary><div class="answer"><p>Open Ulash on your Windows PC and your other device. Connect them on the same local network using the invitation steps above.</p></div></details>
+  <details><summary>How do I disconnect a device or reset the keys?</summary><div class="answer"><p>To remove one connection, open <strong>Devices</strong>, tap the disconnect icon beside the device, and confirm. To remove all connections, open <strong>Settings → Privacy &amp; support</strong>, tap <strong>Reset</strong> next to <strong>Reset device keys</strong>, and confirm. Your received files and history stay on the device.</p></div></details>
   <h2>Contact</h2>
-  <div class="contact"><p>Report a problem or ask a question: <a class="button" href="https://github.com/sardorcos/neverland-legal/issues">Open GitHub Issues</a></p><p>In Ulash: Settings → Advanced → Send diagnostics log, and attach it to your message (it contains no file names or addresses).</p></div>
+  <div class="contact"><p><a class="button" href="https://github.com/sardorcos/neverland-legal/issues">Open a support issue on GitHub</a></p><p>To include a diagnostics log, open <strong>Settings → Privacy &amp; support</strong> in Ulash and tap <strong>Share</strong> next to <strong>Diagnostics log</strong>. The log contains error codes without file names or addresses.</p></div>
 </section>
 
 <section class="lang" id="ru" lang="ru">
   <span class="lang-label">Русский</span>
   <h1>Поддержка Ulash</h1>
-  <p class="lead">Передача фото, видео и файлов между вашими устройствами по Wi-Fi.</p>
-  <details><summary>Другое устройство не появляется</summary><div class="answer"><p>Оба устройства должны быть в одной сети Wi-Fi, Ulash открыт на обоих. Гостевые и некоторые офисные сети изолируют устройства друг от друга — используйте домашнюю сеть или точку доступа телефона. На iPhone разрешите «Локальная сеть» для Ulash: Настройки → Конфиденциальность и безопасность → Локальная сеть.</p></div></details>
-  <details><summary>Как подключить устройство?</summary><div class="answer"><p>На принимающем устройстве откройте «Устройства» → «Показать QR». На другом нажмите «Сканировать QR» или выберите его в разделе «Рядом». Убедитесь, что на обоих экранах одинаковый 6-значный код, и подтвердите.</p></div></details>
-  <details><summary>Где полученные файлы?</summary><div class="answer"><p>iPhone/iPad: в приложении «Файлы» → «На iPhone» → Ulash и в «Истории» приложения. Фото и видео можно «Сохранить в Фото». Android: в «Истории», кнопки «Поделиться» и «Сохранить в Фото».</p></div></details>
-  <details><summary>Работает ли передача в фоне?</summary><div class="answer"><p>Держите Ulash открытым на обоих устройствах. Короткое переключение в другое приложение не мешает; после долгого перерыва передача продолжится сама, когда вы вернётесь.</p></div></details>
-  <details><summary>Можно ли отправить на компьютер без приложения?</summary><div class="answer"><p>Да: «Отправить» → «Отправить по ссылке» покажет QR-код для браузера в той же сети Wi-Fi. Ссылка действует 10 минут и не шифруется — используйте только в доверенной сети.</p></div></details>
-  <details><summary>Как удалить устройство или начать заново?</summary><div class="answer"><p>«Устройства» → удалить устройство. «Настройки» → «Дополнительно» → «Сбросить ключи устройства» отключит все устройства; полученные файлы останутся.</p></div></details>
+  <p class="lead">Справка для Ulash 1.0. Передавайте фото, видео и файлы между своими устройствами по Wi-Fi.</p>
+  <details><summary>Другое устройство не появляется</summary><div class="answer"><p>Подключите оба устройства к одной сети Wi-Fi и откройте Ulash на обоих. Гостевые и некоторые офисные сети блокируют связь между устройствами. Попробуйте домашнюю сеть или точку доступа, которая допускает такую связь. На iPhone и iPad проверьте разрешение для Ulash в разделе «Настройки» → «Конфиденциальность и безопасность» → «Локальная сеть».</p></div></details>
+  <details><summary>Как подключить устройство?</summary><div class="answer"><ol>
+    <li>На получателе откройте <strong>«Получить» → «Показать приглашение»</strong>.</li>
+    <li>На отправителе откройте <strong>«Устройства» → «Сканировать QR»</strong> и отсканируйте приглашение. Можно также нажать <strong>«Скопировать приглашение»</strong> на получателе и вставить текст на отправителе через <strong>«Устройства» → «Ввести приглашение»</strong>.</li>
+    <li>Сверьте код в запросе на получателе с кодом на экране отправителя. Это восемь шестнадцатеричных символов в формате <strong>XXXX-XXXX</strong>. Если они совпадают, нажмите <strong>«Подключить»</strong> на получателе.</li>
+  </ol></div></details>
+  <details><summary>Как отправить файл?</summary><div class="answer"><p>Откройте <strong>«Отправить»</strong>, выберите файл и подключённое устройство, затем нажмите <strong>«Отправить файлы»</strong>. На получателе нажмите <strong>«Принять файлы»</strong>.</p></div></details>
+  <details><summary>Где полученные файлы?</summary><div class="answer"><p>Завершённые передачи находятся в разделе <strong>«История»</strong>. Нажмите <strong>«Открыть файл»</strong>, выберите <strong>«Поделиться»</strong> на iPhone, iPad или Android либо нажмите <strong>«Сохранить копию…»</strong>. На iPhone и iPad место для копии можно выбрать в системном окне «Файлы».</p></div></details>
+  <details><summary>Работает ли передача в фоне?</summary><div class="answer"><p>Во время передачи держите Ulash открытым на обоих устройствах. Если передача приостановилась, снова откройте Ulash на обоих устройствах. При необходимости нажмите <strong>«Продолжить»</strong> на отправителе.</p></div></details>
+  <details><summary>Как отправить файл на компьютер?</summary><div class="answer"><p>Откройте Ulash на компьютере с Windows и на втором устройстве. Подключите их в одной локальной сети по приглашению, как описано выше.</p></div></details>
+  <details><summary>Как отключить устройство или сбросить ключи?</summary><div class="answer"><p>Чтобы убрать одно подключение, откройте <strong>«Устройства»</strong>, нажмите значок отключения рядом с устройством и подтвердите. Чтобы убрать все подключения, откройте <strong>«Настройки» → «Конфиденциальность и поддержка»</strong>, нажмите <strong>«Сбросить»</strong> в строке <strong>«Сбросить ключи устройства»</strong> и подтвердите. Полученные файлы и история сохранятся.</p></div></details>
   <h2>Связь с нами</h2>
-  <div class="contact"><p>Сообщить о проблеме или задать вопрос: <a class="button" href="https://github.com/sardorcos/neverland-legal/issues">Открыть GitHub Issues</a></p><p>В Ulash: «Настройки» → «Дополнительно» → «Отправить журнал диагностики» и приложите его к сообщению (в нём нет имён файлов и адресов).</p></div>
+  <div class="contact"><p><a class="button" href="https://github.com/sardorcos/neverland-legal/issues">Создать обращение на GitHub</a></p><p>Чтобы приложить журнал диагностики, откройте в Ulash <strong>«Настройки» → «Конфиденциальность и поддержка»</strong> и нажмите <strong>«Поделиться»</strong> в строке <strong>«Журнал диагностики»</strong>. В журнале есть коды ошибок без имён файлов и адресов.</p></div>
 </section>
 
 <section class="lang" id="uz" lang="uz">
   <span class="lang-label">Oʻzbekcha</span>
-  <h1>Ulash yordam</h1>
-  <p class="lead">Ikkala qurilma bitta Wi-Fi tarmogʻida boʻlishi va Ulash ikkalasida ochiq boʻlishi kerak. Ulanishda ikkala ekrandagi 6 xonali kod bir xil ekanini tekshiring.</p>
+  <h1>Ulash boʻyicha yordam</h1>
+  <p class="lead">Ulash 1.0 uchun yordam. Rasm, video va fayllarni oʻz qurilmalaringiz oʻrtasida Wi-Fi orqali yuboring.</p>
+  <details><summary>Boshqa qurilma koʻrinmayapti</summary><div class="answer"><p>Ikkala qurilmani bitta Wi-Fi tarmogʻiga ulang va ikkalasida ham Ulash ilovasini oching. Mehmonlar uchun ajratilgan ayrim tarmoqlarda qurilmalar oʻzaro ulana olmaydi. Qurilmalar oʻzaro ulana oladigan tarmoqdan foydalaning. iPhone yoki iPad sozlamalarida Ulash uchun mahalliy tarmoqqa ruxsat berilganini tekshiring.</p></div></details>
+  <details><summary>Qurilmani qanday ulash mumkin?</summary><div class="answer"><ol>
+    <li>Qabul qiluvchi qurilmada <strong>«Qabul qilish» → «Taklifnomani koʻrsatish»</strong>ni bosing.</li>
+    <li>Yuboruvchi qurilmada <strong>«Qurilmalar» → «QR skanerlash»</strong>ni tanlab, QR-kodni skanerlang. Qabul qiluvchi qurilmada <strong>«Taklifnomani nusxalash»</strong>ni bosib, matnni yuboruvchi qurilmadagi <strong>«Qurilmalar» → «Taklifnomani kiritish»</strong> orqali kiritish ham mumkin.</li>
+    <li>Qabul qiluvchi qurilmadagi soʻrov kodini yuboruvchi qurilmada koʻrsatilgan kod bilan solishtiring. Kod sakkizta oʻn oltilik belgidan iborat (<strong>XXXX-XXXX</strong>). Kodlar mos kelsa, qabul qiluvchi qurilmada <strong>«Ulash»</strong>ni bosing.</li>
+  </ol></div></details>
+  <details><summary>Faylni qanday yuborish mumkin?</summary><div class="answer"><p><strong>«Yuborish»</strong> boʻlimida fayl va ulangan qurilmani tanlang, soʻng <strong>«Fayllarni yuborish»</strong>ni bosing. Qabul qiluvchi qurilmada <strong>«Fayllarni qabul qilish»</strong>ni bosing.</p></div></details>
+  <details><summary>Qabul qilingan fayllar qayerda?</summary><div class="answer"><p>Yakunlangan uzatishlar <strong>«Tarix»</strong> boʻlimida koʻrinadi. <strong>«Faylni ochish»</strong>ni bosing, iPhone, iPad yoki Android qurilmasida <strong>«Ulashish»</strong>ni tanlang yoki alohida nusxa uchun <strong>«Nusxasini saqlash…»</strong>ni bosing.</p></div></details>
+  <details><summary>Fayl fonda yuboriladimi?</summary><div class="answer"><p>Uzatish vaqtida Ulash ilovasini ikkala qurilmada ham ochiq tuting. Uzatish toʻxtab qolsa, Ulash ilovasini ikkala qurilmada qayta oching. Kerak boʻlsa, yuboruvchi qurilmada <strong>«Davom ettirish»</strong>ni bosing.</p></div></details>
+  <details><summary>Faylni kompyuterga qanday yuborish mumkin?</summary><div class="answer"><p>Windows kompyuterida va ikkinchi qurilmada Ulash ilovasini oching. Ikkalasini bitta mahalliy tarmoqqa ulang va yuqoridagi taklifnoma orqali ulash amallarini bajaring.</p></div></details>
+  <details><summary>Qurilmani uzish yoki kalitlarni tiklash</summary><div class="answer"><p>Bitta qurilmani uzish uchun <strong>«Qurilmalar»</strong> boʻlimida uning yonidagi uzish belgisini bosing va tasdiqlang. Barcha ulanishlarni bekor qilish uchun <strong>«Sozlamalar» → «Maxfiylik va yordam»</strong> boʻlimida <strong>«Qurilma kalitlarini tiklash»</strong> yonidagi <strong>«Tiklash»</strong>ni bosing va tasdiqlang. Qabul qilingan fayllar va tarix saqlanib qoladi.</p></div></details>
   <h2>Aloqa</h2>
-  <div class="contact"><p><a class="button" href="https://github.com/sardorcos/neverland-legal/issues">GitHub Issues</a></p></div>
+  <div class="contact"><p><a class="button" href="https://github.com/sardorcos/neverland-legal/issues">GitHubʼda murojaat yuborish</a></p><p>Jurnalni murojaatga ilova qilish uchun Ulash ilovasida <strong>«Sozlamalar» → «Maxfiylik va yordam»</strong> boʻlimini oching va <strong>«Diagnostika jurnali»</strong> yonidagi <strong>«Ulashish»</strong>ni bosing. Jurnalda fayl nomlari yoki manzillar keltirilmaydi.</p></div>
 </section>
   <footer><a href="privacy.html">Privacy</a><a href="support.html">Support</a><a href="../index.html">Neverland Playworks</a><br>© 2026 Ulash</footer>
 </div>
